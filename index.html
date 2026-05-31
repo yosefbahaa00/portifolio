@@ -1,71 +1,191 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
-    <title>Your Name</title>
+    <title>معرض أعمال يوسف</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, #020617 0%, #0f172a 50%, #1e1b4b 100%);
+            color: #f1f5f9;
+            font-family: system-ui, -apple-system, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        .container {
+            width: 100%;
+            max-width: 500px;
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+        .card {
+            background-color: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(71, 85, 105, 0.4);
+            padding: 30px;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s ease;
+        }
+        .card:hover {
+            border-color: rgba(99, 102, 241, 0.4);
+            box-shadow: 0 10px 30px rgba(99, 102, 241, 0.05);
+        }
+        .text-center { text-align: center; }
+        .badge {
+            display: inline-block;
+            background-color: rgba(99, 102, 241, 0.1);
+            color: #818cf8;
+            border: 1px solid rgba(99, 102, 241, 0.2);
+            padding: 4px 12px;
+            border-radius: 9999px;
+            font-size: 12px;
+            font-weight: 500;
+            margin-bottom: 16px;
+        }
+        p {
+            color: #94a3b8;
+            font-size: 14px;
+            line-height: 1.6;
+            margin: 0 0 24px 0;
+        }
+        button {
+            background-color: #4f46e5;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 12px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            width: 100%;
+            transition: all 0.2s ease;
+            box-shadow: 0 4px 12px rgba(79, 70, 229, 0.2);
+        }
+        button:hover {
+            background-color: #4338ca;
+        }
+        .skills-grid {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 16px;
+        }
+        .skill-tag {
+            background-color: rgba(51, 65, 85, 0.8);
+            border: 1px solid rgba(71, 85, 105, 0.5);
+            color: #e2e8f0;
+            padding: 6px 14px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 600;
+        }
+        .project-box {
+            background-color: rgba(15, 23, 42, 0.4);
+            border: 1px solid rgba(51, 65, 85, 0.5);
+            padding: 16px;
+            border-radius: 12px;
+            margin-top: 12px;
+        }
+        .project-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 6px;
+        }
+        .project-title {
+            font-size: 14px;
+            font-weight: 700;
+            color: #e2e8f0;
+            margin: 0;
+        }
+        .project-status {
+            font-size: 11px;
+            background-color: rgba(245, 158, 11, 0.1);
+            color: #fbbf24;
+            border: 1px solid rgba(245, 158, 11, 0.2);
+            padding: 2px 8px;
+            border-radius: 9999px;
+        }
+        .project-desc {
+            color: #94a3b8;
+            font-size: 12px;
+            line-height: 1.5;
+            margin: 0;
+        }
+    </style>
+    <!-- مكتبة الأشكال المنبثقة الجاهزة من الإنترنت -->
+    <script src="https://jsdelivr.net"></script>
 </head>
-
 <body>
 
-    <header>
-        <a href="#" class="logo">Your Name</a>
-        <nav class="navigation">
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </header>
+    <div class="container">
 
-    <section class="main">
-        <div>
-            <h2>Hello, I'm [----]<br><span>I'm a Software Developer</span></h2>
-            <h3>I build amazing programs and websites!</h3>
-            <a href="#projects" class="main-btn">View my work</a>
-            <div class="social-icons">
-                <a href="#"><i class="fab fa-linkedin"></i></a>
-                <a href="#"><i class="fab fa-twitter"></i></a>
-                <a href="#"><i class="fab fa-instagram"></i></a>
-                <a href="#"><i class="fab fa-youtube"></i></a>
-            </div>
+        <!-- كارت يوسف الفخم -->
+        <div class="card text-center" dir="ltr">
+            <span class="badge">Frontend Developer Portfolio</span>
+            <h1 style="font-size: 32px; font-weight: 800; margin: 0 0 12px 0; color: #ffffff;">
+                Hi, I'm <span style="color: #22d3ee;">Yosef Bahaa</span>
+            </h1>
+            <p>I am a front-end developer, and I've started my practical journey to apply everything I've learned and build real-world applications.</p>
+            <button onclick="showWelcomeAlert()">View My Projects</button>
         </div>
-    </section>
-    <section class="cards" id="skills">
-        <h2 class="title">Skills</h2>
-        <div class="content">
-            <div class="card">
-                <div class="icon">
-                    <i class="fas fa-code"></i>
-                </div>
-                <div class="info">
-                    <h3>Web Development</h3>
-                    <p>Design and Develop websites using HTML, CSS and JavaScript.</p>
-                </div>
-            </div>
-            <div class="card">
-                <div class="icon">
-                    <i class="fas fa-robot"></i>
-                </div>
-                <div class="info">
-                    <h3>Chatpot Development</h3>
-                    <p>Design and Develop Chatpots with python</p>
-                </div>
-            </div>
-            <div class="card">
-                <div class="icon">
-                    <i class="fas fa-mobile"></i>
-                </div>
-                <div class="info">
-                    <h3>Application Development</h3>
-                    <p>Design and Develop Applications using Dart and FlutterFlow.</p>
-                </div>
+
+        <!-- كارت الـ Coding Skills المظبوط -->
+        <div class="card text-center">
+            <h2 style="color: #818cf8; font-size: 20px; font-weight: 700; margin: 0 0 8px 0;">Coding Skills</h2>
+            <p style="margin-bottom: 0; color: #94a3b8; font-size: 14px;">التقنيات التي تدربت عليها وأتقنها:</p>
+            <div class="skills-grid" dir="ltr">
+                <span class="skill-tag">HTML5</span>
+                <span class="skill-tag">CSS3</span>
+                <span class="skill-tag">JavaScript</span>
+                <span class="skill-tag">Tailwind CSS</span>
             </div>
         </div>
 
-    </section>
+        <!-- كارت خطة المشاريع -->
+        <div class="card">
+            <h2 class="text-center" style="color: #818cf8; font-size: 20px; font-weight: 700; margin: 0 0 16px 0;">مشاريع خطة الـ 10 أيام</h2>
+            
+            <div class="project-box" dir="ltr">
+                <div class="project-header">
+                    <h3 class="project-title">1. Budget Tracker App</h3>
+                    <span class="project-status">قريباً</span>
+                </div>
+                <p class="project-desc" style="text-align: left;">تطبيق تفاعلي بالكامل لحساب الميزانية والمصاريف اليومية مع فلترة ذكية للبيانات.</p>
+            </div>
+
+            <div class="project-box" dir="ltr">
+                <div class="project-header">
+                    <h3 class="project-title">2. Weather Dashboard</h3>
+                    <span class="project-status">قريباً</span>
+                </div>
+                <p class="project-desc" style="text-align: left;">تطبيق يسحب بيانات حية من سيرفرات الطقس العالمية عبر الـ API ويعرضها بشكل مرئي جذاب.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- كود الماتور والتحريك الفوري عشان يشتغل غصب عن المتصفح وبدون ملف خارجي -->
+    <script>
+        function showWelcomeAlert() {
+            Swal.fire({
+                title: 'مرحباً بك في معرض أعمالي!',
+                text: 'أنا يوسف بهاء، مبرمج فرونت إند شغوف. المشاريع الحقيقية قادمة خلال الأيام القادمة، تابعني!',
+                icon: 'success',
+                confirmButtonText: 'بالتوفيق يا بطل',
+                confirmButtonColor: '#4f46e5',
+                background: '#1e293b',
+                color: '#f8fafc'
+            });
+        }
+    </script>
 </body>
 </html>
